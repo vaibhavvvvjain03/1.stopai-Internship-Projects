@@ -1,0 +1,22 @@
+# Raw Datasets & Archives (excluded to keep repository lightweight and within GitHub limits)
+Internship project 1/archive.zip
+Internship project 1/images/
+Internship project 1/annotations/
+Internship project 1/dataset/
+Internship project 2/images/
+Internship project 3/Landmarks/
+
+# Jupyter & Python
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
