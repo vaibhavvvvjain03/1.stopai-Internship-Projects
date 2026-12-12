@@ -209,10 +209,10 @@ Official documentation issued by **1Stop (`1Stop.ai` / Personifwy)** & **Kshitij
 
 | Document | Program / Role | Organization | Period / Issue Date | File |
 |:---|:---|:---|:---|:---|
-| **Certificate of Participation** | Artificial Intelligence | 1Stop × Kshitij, IIT Kharagpur | 01 Dec 2025 – 31 Jan 2026 *(Issued 06 Feb 2026)* | [View PDF](./certificates/Certificate_of_Participation%20-%20Vaibhav_A_Jain.pdf) |
-| **Certificate of Project Completion** | Industrial Program on Artificial Intelligence | 1Stop / Personifwy | 01 Dec 2025 – 31 Jan 2026 *(Issued 08 Feb 2026)* | [View PDF](./certificates/Project_Completion_Certificate%20-%20Vaibhav_A_Jain.pdf) |
 | **Internship Offer Letter** | Artificial Intelligence Intern (Project-Based) | 1Stop.ai / Personifwy | Joining 01 Feb 2026 *(59 days)* | [View PDF](./certificates/Offer-Letter-69721.pdf) |
 | **Internship Certificate** | Artificial Intelligence Internship | 1Stop / Personifwy | 01 Feb 2026 – 01 Apr 2026 | [View PDF](./certificates/Internship_Certificate%20-%20Vaibhav_A_Jain.pdf) |
+| **Certificate of Project Completion** | Industrial Program on Artificial Intelligence | 1Stop / Personifwy | 01 Dec 2025 – 31 Jan 2026 *(Issued 08 Feb 2026)* | [View PDF](./certificates/Project_Completion_Certificate%20-%20Vaibhav_A_Jain.pdf) |
+| **Certificate of Participation** | Artificial Intelligence | 1Stop × Kshitij, IIT Kharagpur | 01 Dec 2025 – 31 Jan 2026 *(Issued 06 Feb 2026)* | [View PDF](./certificates/Certificate_of_Participation%20-%20Vaibhav_A_Jain.pdf) |
 
 ---
 
