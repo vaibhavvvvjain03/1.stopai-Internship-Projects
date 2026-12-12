@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🤖 1Stop.ai — Artificial Intelligence Internship Projects
+# 1Stop.ai — Artificial Intelligence Internship Projects
 
 ### *3-Month Artificial Intelligence Course & Project-Based Internship (`1Stop.ai` / Personifwy)*
 
